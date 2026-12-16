@@ -82,7 +82,7 @@ df = load_data()
 page = st.sidebar.radio("Menu", ["Beranda", "Data", "EDA", "Model & Metrik", "Prediksi"])
 st.sidebar.caption("UAS Machine Learning · Dataset Ames Housing")
 
-ifpage == "Beranda":
+if page == "Beranda":
     st.title("🏠 Prediksi Harga Rumah di Ames, Iowa")
     st.write("Aplikasi regresi untuk memperkirakan harga jual rumah, dari eksplorasi data sampai prediksi.")
     a, b, c = st.co lumns(3)

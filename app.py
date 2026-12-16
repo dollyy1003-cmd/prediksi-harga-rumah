@@ -90,8 +90,23 @@ if page == "Beranda":
     b.metric("Jumlah kolom", df.shape[1])
     c.metric("Harga median", f"${df[TARGET].median():,.0f}")
     st.markdown("**Alur:** Data → EDA → Preprocessing → Pelatihan 4 model → Evaluasi → Prediksi")
-    st.subheader("Kelompok")
-    st.info("Isi nama dan NIM anggota kelompok di sini (file app.py).")
+   
+st.subheader("Identitas Kelompok")
+
+col1, col2 = st.columns(2)
+
+with col1:
+    st.markdown("### Anggota 1")
+    st.write("**Nama:** Rahmat Dolly Fauzan Simbolon")
+    st.write("**NIM:** 241011402987")
+
+with col2:
+    st.markdown("### Anggota 2")
+    st.write("**Nama:** Mila Nur Alisah")
+    st.write("**NIM:** 241911491164")
+
+st.caption("Kelompok 13 · UAS Machine Learning")
+
 
 elif page == "Data":
     st.title("Data")
